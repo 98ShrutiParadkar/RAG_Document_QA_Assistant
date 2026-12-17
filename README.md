@@ -1,5 +1,5 @@
 
-# 📄 PDF-Based Question Answering System using RAG
+# PDF-Based Question Answering System using RAG
 
 An AI-powered Retrieval-Augmented Generation (RAG) application that allows users to ask questions about PDF documents and receive context-based answers using semantic search and transformer-based language models.
 This project implements a RAG pipeline that extracts text from PDF documents, converts text into vector embeddings, retrieves relevant information using FAISS, and generates answers using Google's FLAN-T5 model.
